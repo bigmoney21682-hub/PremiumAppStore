@@ -12,7 +12,7 @@ app.js          grid, detail sheet, share sheet, QR encoder
 sw.js           offline cache so the storefront works on a plane
 manifest.webmanifest
 assets/icons/       one icon per app
-assets/screenshots/ three screenshots per app
+assets/screenshots/ three screenshots per app (set `shots: N` in apps.js for more)
 ```
 
 ## Where the screenshots go

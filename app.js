@@ -207,7 +207,7 @@
 
     var shots = $('sheetShots');
     shots.innerHTML = '';
-    for (var i = 1; i <= SHOT_COUNT; i++) shots.appendChild(shotTile(app, i));
+    for (var i = 1; i <= (app.shots || SHOT_COUNT); i++) shots.appendChild(shotTile(app, i));
 
     overlay.hidden = false;
     document.body.classList.add('locked');
