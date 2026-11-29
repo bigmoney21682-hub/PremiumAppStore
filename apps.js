@@ -124,6 +124,22 @@ window.CATALOG = [
     ]
   },
   {
+    category: 'Science',
+    blurb: 'Watch the planet.',
+    apps: [
+      {
+        slug: 'quake-watch',
+        name: 'Quake Watch',
+        tagline: 'Earth signals, scored against luck.',
+        url: 'https://bigmoney21682-hub.github.io/quake-watch/',
+        icon: 'assets/icons/quake-watch.png',
+        description:
+          'An experiment in earthquake precursors for the Florida region. It logs telluric currents, ionosphere TEC, the local magnetometer and its ULF polarization, solar X-rays and flux, and space weather. Each signal is scored against its own 7-day baseline and combined into one precursor index. When the index goes elevated, a cloud collector that runs around the clock writes a testable forecast (magnitude, radius, time window) and scores it automatically against USGS. The scorecard compares the hit rate with the chance of a quake turning up by luck alone. Tap any forecast to see every chart as it stood when the warning fired.',
+        note: 'Experimental: no method has been shown to predict earthquakes, and this one only earns trust if it beats chance over many forecasts. Not a safety tool.'
+      }
+    ]
+  },
+  {
     category: 'Games',
     blurb: 'For the downtime.',
     apps: [
