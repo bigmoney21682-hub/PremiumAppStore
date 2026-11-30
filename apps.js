@@ -125,6 +125,22 @@ window.CATALOG = [
     ]
   },
   {
+    category: 'Everyday',
+    blurb: 'For errands.',
+    apps: [
+      {
+        slug: 'aisle-finder',
+        name: 'Aisle Finder',
+        tagline: 'Find it. Don’t hunt it.',
+        url: 'https://bigmoney21682-hub.github.io/aisle-finder/',
+        icon: 'assets/icons/aisle-finder.svg',
+        description:
+          'Tells you which aisle an item is in at the store you are standing in, and sorts your shopping list in aisle order so you cross the store once instead of four times. Type a ZIP to add any of the five closest Publix or Home Depot stores in Florida — the whole store directory is built in, so it works with no signal in the back of a Home Depot. Each store keeps its own map: look an item up once, set its aisle, and it is remembered for good. Home Depot items can be imported with their real aisle and bay.',
+        note: 'Everything stays on your device and does not sync. Use Export on the Stores tab to back up your aisle maps.'
+      }
+    ]
+  },
+  {
     category: 'Science',
     blurb: 'Watch the planet.',
     apps: [

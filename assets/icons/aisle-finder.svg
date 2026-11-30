@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Aisle Finder">
+  <defs>
+    <linearGradient id="af-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf0c4"/><stop offset="26%" stop-color="#e7cc72"/>
+      <stop offset="52%" stop-color="#d4af37"/><stop offset="76%" stop-color="#9d7620"/>
+      <stop offset="100%" stop-color="#f3dfa0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0f1115"/>
+  <!-- Shelving receding to a vanishing point: the aisle -->
+  <path d="M96 440 L216 300 M416 440 L296 300" stroke="#5a6b80" stroke-width="12" stroke-linecap="round"/>
+  <path d="M120 412 L226 300 M392 412 L286 300 M150 378 L236 300 M362 378 L276 300"
+        stroke="#3a4757" stroke-width="9" stroke-linecap="round"/>
+  <!-- Hangers -->
+  <path d="M196 72 L196 112 M316 72 L316 112" stroke="#f6e6a8" stroke-width="10" stroke-linecap="round"/>
+  <!-- The overhead aisle sign -->
+  <rect x="118" y="110" width="276" height="150" rx="22" fill="#0b0e14" stroke="url(#af-gold)" stroke-width="12"/>
+  <!-- Location pin inside the sign -->
+  <path d="M256 140 c-30 0 -52 22 -52 50 c0 36 52 64 52 64 s52 -28 52 -64 c0 -28 -22 -50 -52 -50 z"
+        fill="url(#af-gold)"/>
+  <circle cx="256" cy="190" r="18" fill="#0b0e14"/>
+</svg>

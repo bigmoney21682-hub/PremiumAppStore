@@ -38,6 +38,7 @@ The folders are already created for all nine apps:
 | PCB Analyzer          | `assets/screenshots/pcb-analyzer/`      |
 | Schematic Analyzer    | `assets/screenshots/schematic-analyzer/`|
 | Image Analysis        | `assets/screenshots/image-analysis/`    |
+| Aisle Finder          | `assets/screenshots/aisle-finder/`      |
 
 Notes:
 
